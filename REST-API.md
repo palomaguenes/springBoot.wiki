@@ -28,20 +28,40 @@
   </tr>
 </table>
 
+</table>
 
-<table border="1" cellpadding="5" cellspacing="5" width="100%"   
-style="background        color:white;">     
+
+
+<h2>Vertical Headings:</h2>
+<table style="width:100%">
+  <tr>
+    <th>Title:</th>
+    <td>Show balance</td>
+  </tr>
+  <tr>
+    <th>Url</th>
+    <td>/balance?id=:id&username=:username</td>
+  </tr>
+  <tr>
+    <th>Method:</th>
+    <td>GET</td>
+  </tr>
+ <tr>
+    <th>URL Params:</th>
+    <td><u>Required</u>: <b>id=[long]</b> <br> example: id=10 </td> <br> <b>username=[String]</b> <br> example: username=Paf 
+  </tr>
 <tr>
-     <th>Header Name1</th>     
-     <th>Header name2</th>     
-</tr>     
-<tr>         
-    <td>Row 1 Column 1</td> 
-    <td>Row 2 Column 2</td>     
-</tr>    
-<tr>         
-    <td>Row 2 Column 1</td> 
-    <td>Row 2 Column 2</td>     
-</tr>    
+    <th>Success Response:</th>
+    <td>Example: <br> 
+Code: 200 <br>
+Content: {"balance":100,"currency":"P"}</td>
+  </tr>
+  <tr>
+    <th>Error Response:</th>
+    <td>Example: 
+Code:  412 (Precondition Failed)  
+Content: Please, provide an 'id' and 'username' in the url as 'localhost:8080/balance?id=10&username=Paf</td>
+  </tr>
 
-</table> 
+
+</table>
