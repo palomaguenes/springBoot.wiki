@@ -17,7 +17,7 @@
   </tr>
  <tr>
     <th>URL Params:</th>
-    <td><u>Required</u>: <b>id=[long]</b> <br> 
+    <td><u>Required</u><br>: <b>id=[long]</b> <br> 
                          example: id=10   <br> 
                          <b>username=[String]</b> <br> 
                          example: username=Paf
