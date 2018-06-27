@@ -2,7 +2,6 @@
 <h2>Technical Details</h2>
 <h3>/balance</h3>
 
-<h2>Vertical Headings:</h2>
 <table style="width:100%">
   <tr>
     <th>Title:</th>
